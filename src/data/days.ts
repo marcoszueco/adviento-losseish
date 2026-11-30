@@ -40,7 +40,7 @@ export const days: AdventDay[] = [
   { day: 2, phrase: 'Las luces que enciendes afuera también encienden algo adentro.', color: 'red', shape: 'a' },
   {
     day: 25,
-    phrase: 'Feliz Navidad. De todo lo que vimos este mes, lo que se queda es lo que vivimos juntos.',
+    phrase: 'Feliz Navidad. Que todo lo que hemos vivido este año sea solo el principio de mucho, os quiero.',
     color: 'green',
     shape: 'a',
     wide: true,
