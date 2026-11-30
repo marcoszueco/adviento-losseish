@@ -45,8 +45,7 @@ export const days: AdventDay[] = [
     color: 'green',
     shape: 'a',
     wide: true,
-    tall: true,
-    special: true,
+    tall: true
   },
   { day: 10, phrase: 'La mejor decoración es la gente que se reúne alrededor.', color: 'red', shape: 'b' },
   { day: 5, phrase: 'Comparte una sonrisa: es la mejor forma de empezar el adviento.', color: 'blue', shape: 'c', wide: true },
