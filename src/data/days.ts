@@ -54,7 +54,7 @@ export const days: AdventDay[] = [
   { day: 3, phrase: 'Tres compañerxs, tres amigxs, tres hermanxs', color: 'green', shape: 'c', tall: true },
   { day: 9, phrase: 'Cada día que pasa, un motivo más para celebrar.', color: 'blue', shape: 'b' },
   { day: 1, phrase: 'Dicen que lo mejor de la navidad es pasarlo en familia, pero nosotros también somos una.', color: 'red', shape: 'b', wide: true, tall: true },
-  { day: 16, phrase: 'Perdona rápido y abraza despacio.', color: 'ochre', shape: 'd' },
+  { day: 16, phrase: 'Perdona rápido y abraza despacio.', color: 'ochre', shape: 'd', tall: true },
   { day: 15, phrase: 'Mira el cielo: hasta las estrellas se preparan para brillar.', color: 'green', shape: 'b' },
   { day: 14, phrase: 'La ilusión se contagia: compártela sin miedo.', color: 'blue', shape: 'a' },
   { day: 13, phrase: 'Escribe ese mensaje que llevas tiempo pensando.', color: 'ochre', shape: 'a' },
