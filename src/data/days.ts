@@ -29,7 +29,7 @@ export const TOTAL_DAYS = 25
 export const days: AdventDay[] = [
   { day: 18, phrase: 'Guarda un momento de calma solo para ti.', color: 'red', shape: 'a' },
   { day: 9, phrase: 'Cada día que pasa, un motivo más para celebrar.', color: 'blue', shape: 'b' },
-  { day: 3, phrase: 'Hoy toca esperar con ilusión: lo bonito llega a su tiempo.', color: 'green', shape: 'c', tall: true },
+  { day: 3, phrase: 'Tres compañerxs, tres amigxs, tres hermanxs', color: 'green', shape: 'c', tall: true },
   { day: 20, phrase: 'Hoy brinda por todo lo que ha salido bien este año.', color: 'ochre', shape: 'd' },
   { day: 19, phrase: 'Ya casi está aquí. Escucha el tintineo de la ilusión.', color: 'blue', shape: 'a', wide: true },
   { day: 11, phrase: 'Hoy: abraza fuerte, aunque sea de lejos.', color: 'ochre', shape: 'b' },
