@@ -59,7 +59,7 @@ export const days: AdventDay[] = [
   { day: 15, phrase: 'Mira el cielo: hasta las estrellas se preparan para brillar.', color: 'green', shape: 'b' },
   { day: 17, phrase: 'La mesa está más bonita cuando se sienta quien quieres.', color: 'red', shape: 'c', tall: true },
   { day: 12, phrase: 'La nieve no hace falta cuando hay ganas de compartir.', color: 'ochre', shape: 'd' },
-  { day: 13, phrase: 'Escribe ese mensaje que llevas tiempo pensando.', color: 'ochre', shape: 'a', wide: true, tall: true },
+  { day: 13, phrase: 'Escribe ese mensaje que llevas tiempo pensando.', color: 'ochre', shape: 'a', tall: true },
 ]
 
 /** Baldosa de prueba: vive fuera del calendario, al final de la página. */
