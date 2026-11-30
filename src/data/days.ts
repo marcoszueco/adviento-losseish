@@ -36,7 +36,7 @@ export const days: AdventDay[] = [
   { day: 23, phrase: 'Mañana será Navidad. Cierra los ojos y pide un deseo.', color: 'red', shape: 'c' },
   { day: 24, phrase: 'La última puerta antes de la magia: prepara el brindis y la mesa.', color: 'green', shape: 'd', tall: true },
   { day: 14, phrase: 'La ilusión se contagia: compártela sin miedo.', color: 'blue', shape: 'a' },
-  { day: 1, phrase: 'Dicen que lo mejor de la navidad es pasarlo en familia, pero nosotro tambien somos una.', color: 'red', shape: 'b', wide: true, tall: true },
+  { day: 1, phrase: 'Dicen que lo mejor de la navidad es pasarlo en familia, pero nosotros también somos una.', color: 'red', shape: 'b', wide: true, tall: true },
   { day: 21, phrase: 'La última semana sabe a hogar, a mantel y a risas.', color: 'green', shape: 'c' },
   { day: 7, phrase: 'Hay magia en las cosas sencillas si las miras con cariño.', color: 'ochre', shape: 'd' },
   {
