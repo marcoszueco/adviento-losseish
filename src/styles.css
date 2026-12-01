@@ -412,11 +412,15 @@ button {
 
 .dialog__eyebrow {
   margin: 0;
-  font-size: 0.5625rem;
-  font-weight: 600;
-  letter-spacing: 0.42em;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--foreground);
+}
+
+@media (min-width: 640px) {
+  .dialog__eyebrow { font-size: 1.15rem; }
 }
 
 .dialog__phrase {
