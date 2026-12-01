@@ -37,7 +37,7 @@ export const days: AdventDay[] = [
   { day: 10, phrase: 'La mejor decoración es la gente que se reúne alrededor.', color: 'red', shape: 'b' },
   { day: 8, phrase: 'Deja una ventana abierta a la sorpresa.', color: 'ochre', shape: 'd' },
   { day: 22, phrase: 'Deja una silla libre para quien no pudo estar.', color: 'blue', shape: 'b', tall: true },
-  { day: 2, phrase: 'Las luces que enciendes afuera también encienden algo adentro.', color: 'red', shape: 'a' },
+  { day: 2, phrase: 'Con ella empezó todo...Sigue enseñandome el camino de esta vida tan buena que compartimos(;', color: 'red', shape: 'a' },
   {
     day: 25,
     phrase: 'Feliz Navidad. Que todo lo que hemos vivido este año sea solo el principio de mucho, os quiero.',
