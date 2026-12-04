@@ -32,7 +32,7 @@ export const days: AdventDay[] = [
   { day: 6, phrase: 'Hay personas que mejoran tu vida cuando llegan y tu eres una de ellas.', color: 'green', shape: 'c' , tall: true },
   { day: 12, phrase: 'La nieve no hace falta cuando hay ganas de compartir.', color: 'ochre', wide: true, shape: 'd' },
   { day: 23, phrase: 'Mañana será Navidad. Cierra los ojos y pide un deseo.', color: 'red', shape: 'c' },
-  { day: 5, phrase: 'Comparte momentos con gente que siemplemente estando en ellos hace que sean mejores', color: 'blue', shape: 'c', wide: true },
+  { day: 5, phrase: 'Comparte momentos con gente que siemplemente estando en ellos hace que sean mejores.', color: 'blue', shape: 'c', wide: true },
   { day: 24, phrase: 'La última puerta antes de la magia: prepara el brindis y la mesa.', color: 'green', shape: 'd', tall: true },
   { day: 10, phrase: 'La mejor decoración es la gente que se reúne alrededor.', color: 'red', shape: 'b' },
   { day: 8, phrase: 'Deja una ventana abierta a la sorpresa.', color: 'ochre', shape: 'd' },
