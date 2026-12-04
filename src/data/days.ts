@@ -46,7 +46,7 @@ export const days: AdventDay[] = [
     wide: true,
     tall: true
   },
-  { day: 20, phrase: 'Hoy brinda por todo lo que ha salido bien este año.', color: 'ochre', shape: 'd' },
+  { day: 6, phrase: 'Ohana significa familia, familia estar juntos siempre.', color: 'ochre', shape: 'd' },
   { day: 17, phrase: 'La mesa está más bonita cuando se sienta quien quieres.', color: 'red', shape: 'c', tall: true },
   { day: 21, phrase: 'La última semana sabe a hogar, a mantel y a risas.', color: 'green', shape: 'c' },
   { day: 19, phrase: 'Ya casi está aquí. Escucha el tintineo de la ilusión.', color: 'blue', shape: 'a', wide: true },
@@ -58,7 +58,7 @@ export const days: AdventDay[] = [
   { day: 15, phrase: 'Mira el cielo: hasta las estrellas se preparan para brillar.', color: 'green', shape: 'b' },
   { day: 14, phrase: 'La ilusión se contagia: compártela sin miedo.', color: 'blue', shape: 'a' },
   { day: 13, phrase: 'Escribe ese mensaje que llevas tiempo pensando.', color: 'ochre', shape: 'a' },
-  { day: 6, phrase: 'Ohana significa familia, familia estar juntos siempre.', color: 'ochre', shape: 'd', wide: true },
+  { day: 20, phrase: '', color: 'ochre', shape: 'd', wide: true },
 ]
 
 /** Baldosa de prueba: vive fuera del calendario, al final de la página. */
