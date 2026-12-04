@@ -29,7 +29,7 @@ export const TOTAL_DAYS = 25
 export const days: AdventDay[] = [
   { day: 4, phrase: 'Menos mal que hay gente que esta igual de loca que yo, como os quiero.', color: 'blue', shape: 'a', wide: true },
   { day: 18, phrase: 'Guarda un momento de calma solo para ti.', color: 'red', shape: 'a' },
-  { day: 7, phrase: 'Hay personas que mejoran tu vida cuando llegan y tu eres una de ellas.', color: 'green', shape: 'c' , tall: true },
+  { day: 7, phrase: 'Hay personas que aparecen en tu vida y en ese momento ya lo significan todo.', color: 'green', shape: 'c' , tall: true },
   { day: 12, phrase: 'La nieve no hace falta cuando hay ganas de compartir.', color: 'ochre', wide: true, shape: 'd' },
   { day: 23, phrase: 'Mañana será Navidad. Cierra los ojos y pide un deseo.', color: 'red', shape: 'c' },
   { day: 5, phrase: 'Comparte momentos con gente que siemplemente estando en ellos hace que sean mejores.', color: 'blue', shape: 'c', wide: true },
