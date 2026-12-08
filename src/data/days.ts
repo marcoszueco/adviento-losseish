@@ -52,7 +52,7 @@ export const days: AdventDay[] = [
   { day: 19, phrase: 'Ya casi está aquí. Escucha el tintineo de la ilusión.', color: 'blue', shape: 'a', wide: true },
   { day: 11, phrase: 'Hoy: abraza fuerte, aunque sea de lejos.', color: 'ochre', shape: 'b' },
   { day: 3, phrase: 'Tres compañerxs, tres amigxs, tres hermanxs', color: 'green', shape: 'c', tall: true },
-  { day: 9, phrase: '-otra noche para el bar hemos salido a ver que pasa ♫', color: 'blue', shape: 'b' },
+  { day: 9, phrase: 'Otra noche para el bar hemos salido a ver que pasa ♫', color: 'blue', shape: 'b' },
   { day: 1, phrase: 'Dicen que lo mejor de la navidad es pasarlo en familia, pero nosotros también somos una.', color: 'red', shape: 'b', wide: true, tall: true },
   { day: 16, phrase: 'Perdona rápido y abraza despacio.', color: 'ochre', shape: 'd', tall: true },
   { day: 15, phrase: 'Mira el cielo: hasta las estrellas se preparan para brillar.', color: 'green', shape: 'b' },
