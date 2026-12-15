@@ -227,6 +227,7 @@ function DayTile({ data, state, isToday, hint, onSelect }: DayTileProps) {
 
 function DayDialog({ data, onClose }: { data: AdventDay; onClose: () => void }) {
   const closeRef = useRef<HTMLButtonElement>(null)
+  const showMusic = Boolean(data.musicEnabled && data.musicUrl)
 
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null
@@ -258,12 +259,26 @@ function DayDialog({ data, onClose }: { data: AdventDay; onClose: () => void }) 
         <div className="dialog__media">
           <DayPhoto day={data.photoDay ?? data.day} file={data.photoFile} />
         </div>
-        <div className="dialog__caption">
+        <div className={`dialog__caption${showMusic ? ' dialog__caption--with-music' : ''}`}>
           <p className="dialog__eyebrow">
             {data.demo ? 'Ejemplo · así se abre cada día' : `Día ${data.day}${data.special ? ' · especial' : ''}`}
           </p>
           <p className="dialog__phrase">{data.phrase}</p>
         </div>
+        {showMusic && (
+          <a
+            className="dialog__music"
+            href={data.musicUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Escuchar la canción del día ${data.day || 'de prueba'}`}
+            title="Escuchar canción"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M19 3v12.5a2.5 2.5 0 1 1-1.5-2.29V6.1l-8 1.6v9.8a2.5 2.5 0 1 1-1.5-2.29V5l11-2z" />
+            </svg>
+          </a>
+        )}
       </div>
     </div>
   )

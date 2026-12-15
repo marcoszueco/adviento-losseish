@@ -18,6 +18,10 @@ export interface AdventDay {
   photoDay?: number
   /** Nombre de archivo concreto, si la foto no sigue la numeración 01..25. */
   photoFile?: string
+  /** Muestra el botón de música en la viñeta del día. */
+  musicEnabled?: boolean
+  /** Enlace de la canción (YouTube, Spotify, etc.). */
+  musicUrl?: string
 }
 
 export const TOTAL_DAYS = 25
@@ -54,7 +58,7 @@ export const days: AdventDay[] = [
   { day: 3, phrase: 'Tres compañerxs, tres amigxs, tres hermanxs', color: 'green', shape: 'c', tall: true },
   { day: 9, phrase: 'Otra noche para el bar hemos salido a ver que pasa ♫', color: 'blue', shape: 'b' },
   { day: 1, phrase: 'Dicen que lo mejor de la navidad es pasarlo en familia, pero nosotros también somos una.', color: 'red', shape: 'b', wide: true, tall: true },
-  { day: 16, phrase: 'Perdona rápido y abraza despacio.', color: 'ochre', shape: 'd', tall: true },
+  { day: 16, phrase: 'Hay momentos difíciles que simplemente estando tú haces que sean mas fáciles.', color: 'ochre', shape: 'd', tall: true, musicEnabled: true, musicUrl: 'https://open.spotify.com/track/1sSKIA9qifJjsesayU4vLb?si=xnsr8A4BRs25XfqYqHu_ZQ&utm_source=copy-link&pi=EDfZ5XMVQHOk1' },
   { day: 15, phrase: 'Si de normal ya damos miedo, imaginate disfrazados (;', color: 'green', shape: 'b' },
   { day: 14, phrase: 'Ya que tenemos pocas fotos, al menos las pongo todas. Espero seguir sumando momentos contigo :)', color: 'blue', shape: 'a' },
   { day: 13, phrase: 'Gracias por la ilusión que compartimos :b', color: 'ochre', shape: 'a' },
@@ -69,4 +73,6 @@ export const demoDay: AdventDay = {
   shape: 'a',
   demo: true,
   photoFile: 'ejemplo.jpeg',
+  musicEnabled: true,
+  musicUrl: 'https://www.youtube.com/',
 }
