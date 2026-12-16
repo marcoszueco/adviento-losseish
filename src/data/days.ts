@@ -51,7 +51,7 @@ export const days: AdventDay[] = [
     tall: true
   },
   { day: 20, phrase: '', color: 'ochre', shape: 'd' },
-  { day: 17, phrase: 'La mesa está más bonita cuando se sienta quien quieres.', color: 'red', shape: 'c', tall: true },
+  { day: 17, phrase: 'Dos irresponsablemente responsables, la que pone orden en el grupo. Loviu rubita <3', color: 'red', shape: 'c', tall: true, musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/15tHagkk8z306XkyOHqiip?si=082d81c091a946bd' },
   { day: 21, phrase: 'La última semana sabe a hogar, a mantel y a risas.', color: 'green', shape: 'c' },
   { day: 19, phrase: 'Ya casi está aquí. Escucha el tintineo de la ilusión.', color: 'blue', shape: 'a', wide: true },
   { day: 11, phrase: 'Hasta que tú y yo bailemos de esta puta disco no nos saca nadie ♫', color: 'ochre', shape: 'b' , musicEnabled: true, musicUrl:'https://open.spotify.com/track/4FNsQDspil49kbpjvI7G3Y?si=YG1QBSTsSfGZUOMoHj0uVw'},
