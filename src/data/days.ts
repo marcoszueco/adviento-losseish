@@ -40,7 +40,7 @@ export const days: AdventDay[] = [
   { day: 24, phrase: 'La última puerta antes de la magia: prepara el brindis y la mesa.', color: 'green', shape: 'd', tall: true },
   { day: 10, phrase: 'En esta vida hay que tener amigas... de 10 (;', color: 'red', shape: 'b' },
   { day: 8, phrase: 'Define esta foto en 3 palabras... Corre, dímelo.', color: 'ochre', shape: 'd' },
-  { day: 22, phrase: 'Deja una silla libre para quien no pudo estar.', color: 'blue', shape: 'b', tall: true },
+  { day: 20, phrase: 'Ya llegó la navidad ... turururù', color: 'blue', shape: 'b', tall: true , musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/2WtyavTqMHoNMICYdwvaoM?si=b376d4adda034d4f'},
   { day: 2, phrase: 'Con ella empezó todo...Sigue enseñandome el camino de esta vida tan buena que compartimos ☻', color: 'red', shape: 'a' },
   {
     day: 25,
@@ -50,7 +50,7 @@ export const days: AdventDay[] = [
     wide: true,
     tall: true
   },
-  { day: 20, phrase: 'Ya llegó la navidad ... turururù', color: 'ochre', shape: 'd', musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/2WtyavTqMHoNMICYdwvaoM?si=b376d4adda034d4f' },
+  { day: 22, phrase: '', color: 'ochre', shape: 'd'},
   { day: 17, phrase: 'Dos irresponsablemente responsables, la que pone orden en el grupo. Loviu rubita <3', color: 'red', shape: 'c', tall: true, musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/15tHagkk8z306XkyOHqiip?si=082d81c091a946bd' },
   { day: 19, phrase: 'Yo lo que quiero es irme de fiesta... con mis amigas', color: 'green', shape: 'c' , musicEnabled: true, musicUrl:'https://open.spotify.com/track/5ltgjEa92X5tu4VDLF83k6?si=nA40P9G9R5uTtR9CRTVL6g'},
   { day: 21, phrase: 'dia21', color: 'blue', shape: 'a', wide: true},
