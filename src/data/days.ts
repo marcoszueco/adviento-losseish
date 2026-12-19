@@ -50,7 +50,7 @@ export const days: AdventDay[] = [
     wide: true,
     tall: true
   },
-  { day: 20, phrase: '', color: 'ochre', shape: 'd' },
+  { day: 20, phrase: 'Ya llegó la navidad ... turururù', color: 'ochre', shape: 'd', musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/2WtyavTqMHoNMICYdwvaoM?si=b376d4adda034d4f' },
   { day: 17, phrase: 'Dos irresponsablemente responsables, la que pone orden en el grupo. Loviu rubita <3', color: 'red', shape: 'c', tall: true, musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/15tHagkk8z306XkyOHqiip?si=082d81c091a946bd' },
   { day: 19, phrase: 'Yo lo que quiero es irme de fiesta... con mis amigas', color: 'green', shape: 'c' , musicEnabled: true, musicUrl:'https://open.spotify.com/track/5ltgjEa92X5tu4VDLF83k6?si=nA40P9G9R5uTtR9CRTVL6g'},
   { day: 21, phrase: 'dia21', color: 'blue', shape: 'a', wide: true},
