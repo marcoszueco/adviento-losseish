@@ -53,7 +53,7 @@ export const days: AdventDay[] = [
   { day: 22, phrase: '', color: 'ochre', shape: 'd'},
   { day: 17, phrase: 'Dos irresponsablemente responsables, la que pone orden en el grupo. Loviu rubita <3', color: 'red', shape: 'c', tall: true, musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/15tHagkk8z306XkyOHqiip?si=082d81c091a946bd' },
   { day: 19, phrase: 'Yo lo que quiero es irme de fiesta... con mis amigas', color: 'green', shape: 'c' , musicEnabled: true, musicUrl:'https://open.spotify.com/track/5ltgjEa92X5tu4VDLF83k6?si=nA40P9G9R5uTtR9CRTVL6g'},
-  { day: 21, phrase: 'dia21', color: 'blue', shape: 'a', wide: true},
+  { day: 21, phrase: 'Mascarillas para pulir nuestras caras bonitas :b', color: 'blue', shape: 'a', wide: true},
   { day: 11, phrase: 'Hasta que tú y yo bailemos de esta puta disco no nos saca nadie ♫', color: 'ochre', shape: 'b' , musicEnabled: true, musicUrl:'https://open.spotify.com/track/4FNsQDspil49kbpjvI7G3Y?si=YG1QBSTsSfGZUOMoHj0uVw'},
   { day: 3, phrase: 'Tres compañerxs, tres amigxs, tres hermanxs', color: 'green', shape: 'c', tall: true },
   { day: 9, phrase: 'Otra noche para el bar hemos salido a ver que pasa ♫', color: 'blue', shape: 'b', musicEnabled: true, musicUrl: 'https://open.spotify.com/track/2JXn1MQeFqowxtRxgmefuk?si=b1Tl_d8bQKyB3Roe6G8msg' },
