@@ -37,7 +37,7 @@ export const days: AdventDay[] = [
   { day: 12, phrase: '12 meses del año, cada uno tiene sus cosas.', color: 'ochre', wide: true, shape: 'd' },
   { day: 23, phrase: 'RETRO. Viaja al pasado desde el presente para poder revivir momentos en el futuro', color: 'red', shape: 'c', musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/5w5jEsxQeZurjEcV7qtCrK?si=e958100fb2614d07' },
   { day: 5, phrase: 'Comparte momentos con gente que simplemente estando en ellos hace que sean mejores.', color: 'blue', shape: 'c', wide: true },
-  { day: 24, phrase: 'La última puerta antes de la magia: prepara el brindis y la mesa.', color: 'green', shape: 'd', tall: true },
+  { day: 24, phrase: 'Da igual a quien preguntes: en este puzzle siempre seras la pieza que puede encajar', color: 'green', shape: 'd', tall: true },
   { day: 10, phrase: 'En esta vida hay que tener amigas... de 10 (;', color: 'red', shape: 'b' },
   { day: 8, phrase: 'Define esta foto en 3 palabras... Corre, dímelo.', color: 'ochre', shape: 'd' },
   { day: 20, phrase: 'Ya llegó la navidad ... turururù', color: 'blue', shape: 'b', tall: true , musicEnabled: true, musicUrl: 'https://open.spotify.com/intl-es/track/2WtyavTqMHoNMICYdwvaoM?si=b376d4adda034d4f'},
